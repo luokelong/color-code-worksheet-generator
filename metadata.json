@@ -1,0 +1,6 @@
+{
+  "name": "Color Code Worksheet Generator",
+  "description": "Customize shapes, color keys, grid size, pages & themes for 100% vector printable color-matching cognitive worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
